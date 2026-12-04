@@ -1,0 +1,13 @@
+-w /etc/passwd -p wa -k cuentas
+-w /etc/shadow -p wa -k cuentas
+-w /etc/group -p wa -k cuentas
+-w /etc/gshadow -p wa -k cuentas
+-w /etc/sudoers -p wa -k sudo
+-w /etc/sudoers.d -p wa -k sudo
+-w /etc/crontab -p wa -k cron
+-w /etc/cron.d -p wa -k cron
+-w /etc/cron.daily -p wa -k cron
+-w /etc/cron.hourly -p wa -k cron
+-w /var/spool/cron -p wa -k cron
+-w /etc/ssh/sshd_config -p wa -k ssh
+-w /etc/ssh/sshd_config.d -p wa -k ssh

@@ -1,0 +1,19 @@
+Dec 04 03:37:33 srvms-lnx01 sshd[6742]: Invalid user soporte from 127.0.0.1 port 51012
+Dec 04 03:37:35 srvms-lnx01 sshd[6742]: Failed password for invalid user soporte from 127.0.0.1 port 51012 ssh2
+Dec 04 03:37:36 srvms-lnx01 sshd[6742]: Failed password for invalid user soporte from 127.0.0.1 port 51012 ssh2
+Dec 04 03:37:36 srvms-lnx01 sshd[6746]: Invalid user soporte from 127.0.0.1 port 51024
+Dec 04 03:37:38 srvms-lnx01 sshd[6746]: Failed password for invalid user soporte from 127.0.0.1 port 51024 ssh2
+Dec 04 03:37:40 srvms-lnx01 sshd[6750]: Invalid user soporte from 127.0.0.1 port 45202
+Dec 04 03:37:42 srvms-lnx01 sshd[6750]: Failed password for invalid user soporte from 127.0.0.1 port 45202 ssh2
+Dec 04 03:37:44 srvms-lnx01 sshd[6754]: Invalid user soporte from 127.0.0.1 port 45206
+Dec 04 03:37:46 srvms-lnx01 sshd[6754]: Failed password for invalid user soporte from 127.0.0.1 port 45206 ssh2
+Dec 04 03:37:47 srvms-lnx01 sshd[6758]: Invalid user soporte from 127.0.0.1 port 45218
+Dec 04 03:37:50 srvms-lnx01 sshd[6758]: Failed password for invalid user soporte from 127.0.0.1 port 45218 ssh2
+Dec 04 03:37:51 srvms-lnx01 sshd[6762]: Invalid user soporte from 127.0.0.1 port 51482
+Dec 04 03:37:53 srvms-lnx01 sshd[6762]: Failed password for invalid user soporte from 127.0.0.1 port 51482 ssh2
+Dec 04 03:37:55 srvms-lnx01 sshd[6766]: Invalid user soporte from 127.0.0.1 port 51492
+Dec 04 03:37:57 srvms-lnx01 sshd[6766]: Failed password for invalid user soporte from 127.0.0.1 port 51492 ssh2
+Dec 04 03:37:59 srvms-lnx01 sshd[6770]: Invalid user soporte from 127.0.0.1 port 51500
+Dec 04 03:38:01 srvms-lnx01 sshd[6770]: Failed password for invalid user soporte from 127.0.0.1 port 51500 ssh2
+---- Intentos fallidos por usuario y origen ----
+      9 soporte 127.0.0.1

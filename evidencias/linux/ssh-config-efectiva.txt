@@ -1,0 +1,5 @@
+maxauthtries 3
+clientaliveinterval 300
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no

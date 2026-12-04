@@ -1,0 +1,9 @@
+
+-w /etc/passwd -p wa -k identidad
+-w /etc/shadow -p wa -k identidad
+-w /etc/group -p wa -k identidad
+-w /etc/sudoers -p wa -k sudo
+-w /etc/ssh/sshd_config -p wa -k ssh
+-w /etc/cron.d/ -p wa -k cron
+-w /etc/crontab -p wa -k cron
+-w /var/log/auth.log -p wa -k autenticacion
