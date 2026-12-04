@@ -1,0 +1,14 @@
+=== hunt-ioc.sh | srvms-lnx01 | 2026-12-04 04:27:13 | desde: 3 hours ago | umbral: 5 ===
+
+--- [T1136] Cambios en cuentas y grupos (key=cuentas) ---
+12/04/2026 03:22:01 auid=silverms exe=/usr/sbin/useradd
+12/04/2026 03:22:01 auid=silverms exe=/usr/sbin/userdel
+
+--- [T1053] Cambios en cron (key=cron) ---
+12/04/2026 03:25:30 auid=silverms exe=/usr/bin/rm
+12/04/2026 03:25:30 auid=silverms exe=/usr/bin/tee
+
+--- [T1110] Fallos de SSH por origen (umbral: 5) ---
+ALERTA: 9 fallos desde 127.0.0.1
+
+=== fin ===
