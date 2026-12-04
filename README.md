@@ -8,8 +8,8 @@ Registro, auditoría y detección: un municipio ficticio (esperanza.local)
 cuyos registros se sobrescriben y no se revisan.
 
 ## Equipo
-- moises.vega7578 (líder)
-- moises.serrano7440
+- moises.serrano7440 (líder)
+- genesis.gomez5495
 - ansleidy.ortega5506
 
 ## Laboratorio
