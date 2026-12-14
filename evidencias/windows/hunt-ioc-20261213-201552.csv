@@ -1,0 +1,5 @@
+﻿"Hora","Tecnica","EventoId","Severidad","Detalle"
+"12/13/2026 8:08:45 PM","T1053 Tarea programada","4698","Alta","Tarea '\Microsoft\Windows\Windows Defender\Windows Defender Scheduled Scan' creada por 'DC01$'"
+"12/13/2026 8:15:11 PM","T1110 Cuenta bloqueada","4740","Media","Cuenta 'auxcontable' bloqueada (origen: KALI)"
+"12/13/2026 8:15:12 PM","T1110 Fuerza bruta","4776","Alta","10 fallos para 'auxcontable' desde 'KALI' (20:15:11 a 20:15:12)"
+"12/13/2026 8:15:12 PM","T1110 Fuerza bruta","4625","Alta","10 fallos para 'auxcontable' desde '192.168.168.131' (20:15:11 a 20:15:12)"
